@@ -1,0 +1,90 @@
+### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+# === Arquivos compilados ===
+*.class
+*.jar
+*.war
+*.ear
+
+# === Pastas de build ===
+/bin/
+/build/
+/out/
+/target/
+
+# === Configurações do IntelliJ IDEA ===
+/.idea/
+/*.iml
+/*.iws
+/.idea_modules/
+workspace.xml
+tasks.xml
+/dictionaries/
+*.ipr
+*.iws
+*.iml
+
+# === Dependências do Maven/Gradle ===
+/.gradle/
+/.mvn/
+/.gradle-cache/
+
+# === Logs e arquivos temporários ===
+*.log
+*.tmp
+*.swp
+*.DS_Store
+*.bak
+
+# === Outros ===
+# Arquivos de sistema do Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Arquivos de sistema do Mac
+.AppleDouble
+.LSOverride
+
+# Arquivos de pacote Eclipse (caso alguém use junto)
+/.metadata/
+/.project
+/.classpath
+/.settings/
+
+# Arquivos de cobertura de testes
+coverage/
+*.ec
+*.em
+*.hprof
+
+# Arquivos do sistema de controle de versão local
+*.orig
