@@ -83,35 +83,35 @@ Por exemplo, no IntelliJ IDEA:
 
 ### **Menu do Sistema**
 
-=== GERENCIADOR DE BOARDS ===
-1 - Criar novo board
-2 - Selecionar board
-3 - Excluir board
-4 - Listar boards
-0 - Sair
+=== GERENCIADOR DE BOARDS ===  
+1 - Criar novo board  
+2 - Selecionar board  
+3 - Excluir board  
+4 - Listar boards  
+0 - Sair  
 
 
 Ao selecionar um board, você acessará o menu de gestão de tarefas:
 
-=== GERENCIAR TAREFAS ===
+=== GERENCIAR TAREFAS ===  
 
-1 - Criar tarefa
-2 - Listar tarefas
-3 - Atualizar status
-0 - Voltar
+1 - Criar tarefa  
+2 - Listar tarefas  
+3 - Atualizar status  
+0 - Voltar  
 
 ---
 
 ### **Exemplo de Uso**
 
-=== GERENCIADOR DE BOARDS ===
-1 - Criar novo board
-2 - Selecionar board
-3 - Excluir board
-4 - Listar boards
-0 - Sair
-Escolha uma opção: 1
-Digite o nome do board: Desenvolvimento Back-end
+=== GERENCIADOR DE BOARDS ===  
+1 - Criar novo board  
+2 - Selecionar board  
+3 - Excluir board  
+4 - Listar boards  
+0 - Sair  
+Escolha uma opção: 1  
+Digite o nome do board: Desenvolvimento Back-end  
 ✅ Board criado com sucesso!
 
 
